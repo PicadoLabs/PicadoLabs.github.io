@@ -8,28 +8,28 @@ export const Snapshot = () => {
       link: 'https://github.com/PicadoLabs/build-with-ai',
       stage: 'Plan',
       problem: 'Developers face blank canvas paralysis, context drift, and broken code when asking AI to build whole applications.',
-      edge: 'Zero-API, local-first CLI with 11 production templates and persistent .buildwithai/ context injection (31 contributors • 1.4k downloads • npm v1.4.0).'
+      edge: 'Zero-API, local-first CLI with 11 production templates and persistent .buildwithai/ context injection (30 contributors • 1.4k+ downloads • npm v1.4.0).'
     },
     {
       project: 'AI Model Router',
       link: 'https://github.com/PicadoLabs/ai-model-router',
       stage: 'Route',
       problem: 'Companies face ballooning API costs, rate limits, and latency spikes across models without explainable routing logic.',
-      edge: 'Sub-3ms Pareto AI Traffic Control Room UI with triple-mode analysis, Thompson Sampling RL, and PyPI distribution (11 contributors • 2.8k+ PyPI downloads • model-router-cli v1.2.0).'
+      edge: 'Sub-3ms Pareto AI Traffic Control Room UI with triple-mode analysis, Thompson Sampling RL, and PyPI distribution (12 contributors • 3.1k+ PyPI downloads • model-router-cli v1.2.0).'
     },
     {
       project: 'Terminal Agent',
       link: 'https://github.com/PicadoLabs/terminal-agent',
       stage: 'Execute',
       problem: 'Autonomous coding agents make sweeping unverified changes, hallucinate task success, and break repository builds.',
-      edge: 'Verify-first sandboxing (psutil/Docker), 12 core tools, 12-category self-healing recovery, and instant checkpoint rollback (3 contributors • 1.0k+ PyPI downloads • terminal-agent-cli v0.1.1).'
+      edge: 'Verify-first sandboxing (psutil/Docker), 12 core tools, 12-category self-healing recovery, and instant checkpoint rollback (4 contributors • 1.2k+ PyPI downloads • terminal-agent-cli v0.1.1).'
     },
     {
       project: 'AgentBench',
       link: 'https://github.com/PicadoLabs/agent-bench',
       stage: 'Evaluate',
       problem: 'Traditional LLM benchmarks test isolated toy functions, while evaluating multi-turn agents is complex and provider-locked.',
-      edge: 'Instant GitHub PR Ingestion into reproducible tasks, 12 polyglot benchmarks, local Ollama mode ($0 cost), and 5D composite scoring (4 contributors • 520+ PyPI downloads • agentbench-core v1.0.0).'
+      edge: 'Instant GitHub PR Ingestion into reproducible tasks, 12 polyglot benchmarks, local Ollama mode ($0 cost), and 5D composite scoring (4 contributors • 780+ PyPI downloads • agentbench-core v1.0.0).'
     }
   ];
 

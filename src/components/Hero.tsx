@@ -1,16 +1,26 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, Code2, Network, Terminal, ShieldCheck, Command } from 'lucide-react';
+import { Code2, Network, Terminal, ShieldCheck, Command, Download, Users, Star, Copy, Check } from 'lucide-react';
 
 export const Hero = () => {
   const [activeTab, setActiveTab] = useState('plan');
+  const [copied, setCopied] = useState(false);
 
   const tabs = [
-    { id: 'plan', label: 'Plan', icon: Code2, cmd: 'npx build-with-ai init' },
-    { id: 'route', label: 'Route', icon: Network, cmd: 'modelrouter route "Build async rate limiter"' },
-    { id: 'execute', label: 'Execute', icon: Terminal, cmd: 'terminal-agent run "Implement JWT auth with tests"' },
-    { id: 'verify', label: 'Evaluate', icon: ShieldCheck, cmd: 'python agentbench.py run --provider ollama' },
+    { id: 'plan', label: 'Plan', icon: Code2, cmd: 'npm install -g build-with-ai' },
+    { id: 'route', label: 'Route', icon: Network, cmd: 'pip install model-router-cli' },
+    { id: 'execute', label: 'Execute', icon: Terminal, cmd: 'pip install terminal-agent-cli' },
+    { id: 'verify', label: 'Evaluate', icon: ShieldCheck, cmd: 'pip install agentbench-core' },
   ];
+
+  const handleCopy = () => {
+    const activeCmd = tabs.find(t => t.id === activeTab)?.cmd;
+    if (activeCmd) {
+      navigator.clipboard.writeText(activeCmd);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    }
+  };
 
   return (
     <section className="relative min-h-[100vh] flex flex-col items-center justify-center pt-32 pb-24 overflow-hidden bg-white" id="top">
@@ -101,7 +111,7 @@ export const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-16"
+          className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-12"
         >
           <a href="#quickstart" className="w-full sm:w-auto px-6 py-2.5 rounded-full bg-zinc-900 hover:bg-black text-white text-[14px] font-semibold transition-all shadow-md flex justify-center">
             Start for free
@@ -129,7 +139,7 @@ export const Hero = () => {
               return (
                 <button
                   key={tab.id}
-                  onClick={() => setActiveTab(tab.id)}
+                  onClick={() => { setActiveTab(tab.id); setCopied(false); }}
                   className={`flex items-center gap-2 px-4 py-2 rounded-full text-[13px] font-semibold transition-all ${
                     isActive 
                       ? 'bg-emerald-500 text-white shadow-sm' 
@@ -159,9 +169,40 @@ export const Hero = () => {
                 </span>
               </motion.div>
             </AnimatePresence>
-            <button className="h-10 w-10 sm:w-12 sm:h-12 shrink-0 rounded-[14px] bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center transition-colors shadow-sm mr-0.5">
-              <ArrowRight className="w-5 h-5" />
+            <button
+              onClick={handleCopy}
+              title="Copy install command"
+              aria-label="Copy install command"
+              className="h-10 w-10 sm:w-12 sm:h-12 shrink-0 rounded-[14px] bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center transition-colors shadow-sm mr-0.5 cursor-pointer"
+            >
+              {copied ? <Check className="w-5 h-5" /> : <Copy className="w-4 h-4" />}
             </button>
+          </div>
+        </motion.div>
+
+        {/* Live Ecosystem Stats Strip */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.5, duration: 0.5 }}
+          className="mt-8 inline-flex flex-wrap items-center justify-center gap-4 sm:gap-6 px-6 py-3 rounded-full bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_4px_24px_-6px_rgba(0,0,0,0.06)]"
+        >
+          <div className="flex items-center gap-2">
+            <Download className="w-4 h-4 text-emerald-600" />
+            <span className="font-mono text-[13px] font-bold text-zinc-900">6.6k+</span>
+            <span className="text-[12px] font-medium text-zinc-500">Total Downloads</span>
+          </div>
+          <div className="hidden sm:block w-px h-4 bg-zinc-200" />
+          <div className="flex items-center gap-2">
+            <Users className="w-4 h-4 text-emerald-600" />
+            <span className="font-mono text-[13px] font-bold text-zinc-900">43+</span>
+            <span className="text-[12px] font-medium text-zinc-500">Contributors</span>
+          </div>
+          <div className="hidden sm:block w-px h-4 bg-zinc-200" />
+          <div className="flex items-center gap-2">
+            <Star className="w-4 h-4 text-emerald-600" />
+            <span className="font-mono text-[13px] font-bold text-zinc-900">24</span>
+            <span className="text-[12px] font-medium text-zinc-500">GitHub Stars</span>
           </div>
         </motion.div>
 
