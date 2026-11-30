@@ -98,7 +98,7 @@ export const Footer = () => {
             </div>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/5 bg-[#12141a] text-[11px] font-bold text-zinc-300 shadow-sm mt-1">
               <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
-              43+ Active Contributors
+              42+ Active Contributors
             </div>
           </div>
         </div>
@@ -147,7 +147,7 @@ export const Footer = () => {
               <ArrowUpRight className="w-3 h-3" />
             </a>
             <a href="mailto:picadolabs@gmail.com" className="text-[12px] font-semibold text-zinc-400 hover:text-white transition-colors">Contact</a>
-            <a href="https://github.com/PicadoLabs" target="_blank" rel="noopener noreferrer" className="text-[12px] font-semibold text-zinc-400 hover:text-white transition-colors">Community (43+ Devs)</a>
+            <a href="https://github.com/PicadoLabs" target="_blank" rel="noopener noreferrer" className="text-[12px] font-semibold text-zinc-400 hover:text-white transition-colors">Community (42+ Devs)</a>
           </div>
         </div>
 
@@ -175,7 +175,7 @@ export const Footer = () => {
       </div>
 
       {/* Giant Logo at bottom matching context.dev style */}
-      <div className="w-full flex justify-center items-end pointer-events-none select-none overflow-hidden h-[180px] sm:h-[240px] md:h-[320px] mt-4 relative z-0">
+      <div className="w-full flex justify-center items-end pointer-events-none select-none overflow-hidden h-[110px] sm:h-[220px] md:h-[300px] mt-4 relative z-0">
         <h1 className="flex items-baseline leading-[0.75]">
           <span className="text-[18vw] font-black tracking-tighter text-emerald-500">
             picado

@@ -9,7 +9,7 @@ const projects = [
     name: 'build-with-ai',
     desc: 'Zero-API, local-first CLI that turns software ideas into phased architecture plans with persistent context memory (.buildwithai/) and 11 production templates.',
     stack: 'npm • Node.js (>=18) • TypeScript',
-    stats: '30 contributors • 1.4k+ downloads',
+    stats: '30+ contributors • 1.5k+ downloads',
     repo: 'https://github.com/PicadoLabs/build-with-ai',
     packageUrl: 'https://www.npmjs.com/package/build-with-ai',
     packageLabel: 'npm: build-with-ai'
@@ -20,7 +20,7 @@ const projects = [
     name: 'Model Router',
     desc: 'Sub-3ms Pareto AI Traffic Control Room with triple-mode heuristics + ONNX embeddings, Thompson Sampling RL auto-tuning, and PyPI distribution.',
     stack: 'PyPI • Python (>=3.10) • FastAPI • React 18',
-    stats: '12 contributors • 3.1k+ PyPI downloads',
+    stats: '13+ contributors • 4k+ PyPI downloads',
     repo: 'https://github.com/PicadoLabs/ai-model-router',
     packageUrl: 'https://pypi.org/project/model-router-cli/',
     packageLabel: 'PyPI: model-router-cli'
@@ -31,7 +31,7 @@ const projects = [
     name: 'Terminal Agent',
     desc: 'Verify-first autonomous coding agent with independent test verifier, 12 core tools, dual sandboxing (psutil/Docker), and instant checkpoint rollback.',
     stack: 'PyPI • Python (>=3.10) • Typer • Docker',
-    stats: '4 contributors • 1.2k+ PyPI downloads',
+    stats: '3+ contributors • 1.1k+ PyPI downloads',
     repo: 'https://github.com/PicadoLabs/terminal-agent',
     packageUrl: 'https://pypi.org/project/terminal-agent-cli/',
     packageLabel: 'PyPI: terminal-agent-cli'
@@ -42,7 +42,7 @@ const projects = [
     name: 'AgentBench',
     desc: 'Provider-agnostic benchmark platform with instant GitHub PR ingestion into reproducible tasks, local Ollama mode ($0 cost), and 5D composite scoring.',
     stack: 'PyPI • Python (>=3.10) • Node.js • Pytest',
-    stats: '4 contributors • 780+ PyPI downloads',
+    stats: '4+ contributors • 830+ PyPI downloads',
     repo: 'https://github.com/PicadoLabs/agent-bench',
     packageUrl: 'https://pypi.org/project/agentbench-core/',
     packageLabel: 'PyPI: agentbench-core'

@@ -91,7 +91,7 @@ export const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
-          className="text-[3rem] sm:text-[4rem] md:text-[4.5rem] lg:text-[5rem] font-semibold text-zinc-900 tracking-tight leading-[1.05] mb-6"
+          className="text-[2.25rem] sm:text-[3.75rem] md:text-[4.5rem] lg:text-[5rem] font-semibold text-zinc-900 tracking-tight leading-[1.08] mb-6"
         >
           The verify-first <span className="text-emerald-500 font-medium">{"{pipeline}"}</span> for <span className="text-emerald-500 font-medium">agents</span>
         </motion.h1>
@@ -132,7 +132,7 @@ export const Hero = () => {
           className="w-full max-w-[700px] p-3 sm:p-4 rounded-[28px] bg-white/40 border border-white/60 backdrop-blur-2xl shadow-[0_8px_40px_-12px_rgba(0,0,0,0.1)] relative"
         >
           {/* Tabs */}
-          <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 p-1 mb-3">
+          <div className="grid grid-cols-4 sm:flex sm:flex-nowrap items-center gap-1 sm:gap-2 p-1 mb-3">
             {tabs.map((tab) => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;
@@ -140,14 +140,14 @@ export const Hero = () => {
                 <button
                   key={tab.id}
                   onClick={() => { setActiveTab(tab.id); setCopied(false); }}
-                  className={`flex items-center gap-2 px-4 py-2 rounded-full text-[13px] font-semibold transition-all ${
+                  className={`flex items-center justify-center sm:justify-start gap-1 sm:gap-2 px-2 py-1.5 sm:px-4 sm:py-2 rounded-full text-[11px] sm:text-[13px] font-semibold transition-all ${
                     isActive 
                       ? 'bg-emerald-500 text-white shadow-sm' 
                       : 'bg-transparent text-zinc-500 hover:text-zinc-800 hover:bg-white/50'
                   }`}
                 >
-                  <Icon className="w-3.5 h-3.5" />
-                  <span>{tab.label}</span>
+                  <Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
+                  <span className="truncate">{tab.label}</span>
                 </button>
               );
             })}
@@ -164,7 +164,7 @@ export const Hero = () => {
                 transition={{ duration: 0.15 }}
                 className="flex-1 flex items-center pl-4 overflow-hidden"
               >
-                <span className="font-mono text-[14px] text-zinc-600 truncate">
+                <span className="font-mono text-[12px] sm:text-[14px] text-zinc-600 truncate">
                   {tabs.find(t => t.id === activeTab)?.cmd}
                 </span>
               </motion.div>
@@ -185,17 +185,17 @@ export const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5, duration: 0.5 }}
-          className="mt-8 inline-flex flex-wrap items-center justify-center gap-4 sm:gap-6 px-6 py-3 rounded-full bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_4px_24px_-6px_rgba(0,0,0,0.06)]"
+          className="mt-8 inline-flex flex-wrap items-center justify-center gap-3 sm:gap-6 px-4 py-2.5 sm:px-6 sm:py-3 rounded-2xl sm:rounded-full bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_4px_24px_-6px_rgba(0,0,0,0.06)]"
         >
           <div className="flex items-center gap-2">
             <Download className="w-4 h-4 text-emerald-600" />
-            <span className="font-mono text-[13px] font-bold text-zinc-900">6.6k+</span>
+            <span className="font-mono text-[13px] font-bold text-zinc-900">7.4k+</span>
             <span className="text-[12px] font-medium text-zinc-500">Total Downloads</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-zinc-200" />
           <div className="flex items-center gap-2">
             <Users className="w-4 h-4 text-emerald-600" />
-            <span className="font-mono text-[13px] font-bold text-zinc-900">43+</span>
+            <span className="font-mono text-[13px] font-bold text-zinc-900">42+</span>
             <span className="text-[12px] font-medium text-zinc-500">Contributors</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-zinc-200" />

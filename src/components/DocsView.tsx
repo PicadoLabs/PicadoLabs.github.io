@@ -125,7 +125,22 @@ export const DocsView = () => {
       </div>
 
       {/* Main Content */}
-      <div className="flex-1 max-w-3xl">
+      <div className="flex-1 max-w-3xl min-w-0">
+
+        {/* Mobile Section Nav */}
+        <div className="md:hidden sticky top-16 z-30 -mx-6 px-6 py-3 mb-6 bg-white/90 backdrop-blur-md border-b border-zinc-200 flex items-center gap-2 overflow-x-auto no-scrollbar">
+          {navItems.map(item => (
+            <button
+              key={item.id}
+              onClick={() => scrollTo(item.id)}
+              className={`shrink-0 px-3 py-1.5 text-[12px] font-semibold rounded-full transition-colors ${
+                activeId === item.id ? 'bg-emerald-500 text-white' : 'bg-zinc-100 text-zinc-600 hover:bg-zinc-200'
+              }`}
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
 
         {/* ── OVERVIEW ── */}
         <section id="overview" className="mb-20 scroll-mt-28">
@@ -185,10 +200,10 @@ export const DocsView = () => {
               <div>The Picado Edge</div>
             </div>
             {[
-              { project: 'build-with-ai', link: 'https://github.com/PicadoLabs/build-with-ai', stage: 'Plan', problem: 'Developers face blank canvas paralysis, context drift, and broken code when asking AI to build whole applications.', edge: 'Zero-API, local-first CLI with 11 production templates and persistent .buildwithai/ context injection (30 contributors • 1.4k+ downloads • npm v1.4.0).' },
-              { project: 'AI Model Router', link: 'https://github.com/PicadoLabs/ai-model-router', stage: 'Route', problem: 'Companies face ballooning API costs, rate limits, and latency spikes across models without explainable routing logic.', edge: 'Sub-3ms Pareto AI Traffic Control Room UI with triple-mode analysis, Thompson Sampling RL, and PyPI distribution (12 contributors • 3.1k+ PyPI downloads • model-router-cli v1.2.0).' },
-              { project: 'Terminal Agent', link: 'https://github.com/PicadoLabs/terminal-agent', stage: 'Execute', problem: 'Autonomous coding agents make sweeping unverified changes, hallucinate task success, and break repository builds.', edge: 'Verify-first sandboxing (psutil/Docker), 12 core tools, 12-category self-healing recovery, and instant checkpoint rollback (4 contributors • 1.2k+ PyPI downloads • terminal-agent-cli v0.1.1).' },
-              { project: 'AgentBench', link: 'https://github.com/PicadoLabs/agent-bench', stage: 'Evaluate', problem: 'Traditional LLM benchmarks test isolated toy functions, while evaluating multi-turn agents is complex and provider-locked.', edge: 'Instant GitHub PR Ingestion into reproducible tasks, 12 polyglot benchmarks, local Ollama mode ($0 cost), and 5D composite scoring (4 contributors • 780+ PyPI downloads • agentbench-core v1.0.0).' }
+              { project: 'build-with-ai', link: 'https://github.com/PicadoLabs/build-with-ai', stage: 'Plan', problem: 'Developers face blank canvas paralysis, context drift, and broken code when asking AI to build whole applications.', edge: 'Zero-API, local-first CLI with 11 production templates and persistent .buildwithai/ context injection (30+ contributors • 1.5k+ downloads • npm v1.4.0).' },
+              { project: 'AI Model Router', link: 'https://github.com/PicadoLabs/ai-model-router', stage: 'Route', problem: 'Companies face ballooning API costs, rate limits, and latency spikes across models without explainable routing logic.', edge: 'Sub-3ms Pareto AI Traffic Control Room UI with triple-mode analysis, Thompson Sampling RL, and PyPI distribution (13+ contributors • 4k+ PyPI downloads • model-router-cli v1.2.0).' },
+              { project: 'Terminal Agent', link: 'https://github.com/PicadoLabs/terminal-agent', stage: 'Execute', problem: 'Autonomous coding agents make sweeping unverified changes, hallucinate task success, and break repository builds.', edge: 'Verify-first sandboxing (psutil/Docker), 12 core tools, 12-category self-healing recovery, and instant checkpoint rollback (3+ contributors • 1.1k+ PyPI downloads • terminal-agent-cli v0.1.1).' },
+              { project: 'AgentBench', link: 'https://github.com/PicadoLabs/agent-bench', stage: 'Evaluate', problem: 'Traditional LLM benchmarks test isolated toy functions, while evaluating multi-turn agents is complex and provider-locked.', edge: 'Instant GitHub PR Ingestion into reproducible tasks, 12 polyglot benchmarks, local Ollama mode ($0 cost), and 5D composite scoring (4+ contributors • 830+ PyPI downloads • agentbench-core v1.0.0).' }
             ].map((row, i) => (
               <div key={i} className={`grid grid-cols-1 md:grid-cols-[1.1fr_0.6fr_1.6fr_1.7fr] px-5 py-4 items-start gap-4 md:gap-6 ${i < 3 ? 'border-b border-zinc-200' : ''} hover:bg-white transition-colors`}>
                 <div><a href={row.link} target="_blank" rel="noopener noreferrer" className="font-bold text-emerald-600 hover:text-emerald-700 underline underline-offset-2 decoration-emerald-200">{row.project}</a></div>
@@ -209,7 +224,7 @@ export const DocsView = () => {
             <h2 className="text-2xl font-bold text-zinc-900 tracking-tight">build-with-ai</h2>
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-[11px] font-bold">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              30 contributors • 1.4k+ downloads
+              30+ contributors • 1.5k+ downloads
             </span>
             <a href="https://github.com/PicadoLabs/build-with-ai" target="_blank" rel="noopener noreferrer" className="ml-auto text-[12px] font-semibold text-zinc-400 hover:text-emerald-600 flex items-center gap-1 transition-colors"><ExternalLink className="w-3.5 h-3.5" /> GitHub</a>
           </div>
@@ -219,7 +234,7 @@ export const DocsView = () => {
           <div className="border border-zinc-200 rounded-xl overflow-hidden mb-6">
             <InfoRow label="Package" value="build-with-ai (npm v1.4.0)" link="https://www.npmjs.com/package/build-with-ai" />
             <div className="border-t border-zinc-100"><InfoRow label="Tech Stack" value="Node.js (>=18), TypeScript, npx" /></div>
-            <div className="border-t border-zinc-100"><InfoRow label="Community" value="30 contributors • 1,466+ npm downloads • 27 forks • 8 stars" /></div>
+            <div className="border-t border-zinc-100"><InfoRow label="Community" value="30+ contributors • 1.5k+ npm downloads • 27 forks • 8 stars" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Cost" value="$0 — Zero API keys required (100% Local)" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Templates" value="11 production templates (SaaS MVP, Full-Stack, REST API, FastAPI, Mobile, Flutter, Electron, Chrome Ext, AI Agent, Multi-Agent, Discord Bot)" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Storage" value="Branch-scoped .buildwithai/ memory + automated documentation export" /></div>
@@ -247,7 +262,7 @@ export const DocsView = () => {
             <h2 className="text-2xl font-bold text-zinc-900 tracking-tight">Model Router</h2>
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-[11px] font-bold">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              12 contributors • 3.1k+ PyPI downloads
+              13+ contributors • 4k+ PyPI downloads
             </span>
             <a href="https://github.com/PicadoLabs/ai-model-router" target="_blank" rel="noopener noreferrer" className="ml-auto text-[12px] font-semibold text-zinc-400 hover:text-emerald-600 flex items-center gap-1 transition-colors"><ExternalLink className="w-3.5 h-3.5" /> GitHub</a>
           </div>
@@ -257,7 +272,7 @@ export const DocsView = () => {
           <div className="border border-zinc-200 rounded-xl overflow-hidden mb-6">
             <InfoRow label="PyPI Package" value="model-router-cli (v1.2.0)" link="https://pypi.org/project/model-router-cli/" />
             <div className="border-t border-zinc-100"><InfoRow label="Tech Stack" value="Python (>=3.10), FastAPI, React 18, Typer" /></div>
-            <div className="border-t border-zinc-100"><InfoRow label="Community" value="12 contributors • 3,140+ PyPI downloads • 15 forks • 5 stars" /></div>
+            <div className="border-t border-zinc-100"><InfoRow label="Community" value="13+ contributors • 4k+ PyPI downloads • 15 forks • 5 stars" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Dashboard" value="AI Traffic Control Room (FastAPI + React with live SSE streaming, A/B simulator)" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Resilience" value="Sliding-window circuit breaker + tiered fallback supervisor (429/503 retry)" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Observability" value="OpenTelemetry distributed tracing + native Prometheus /metrics" /></div>
@@ -309,7 +324,7 @@ export const DocsView = () => {
             <h2 className="text-2xl font-bold text-zinc-900 tracking-tight">Terminal Agent</h2>
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-[11px] font-bold">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              4 contributors • 1.2k+ PyPI downloads
+              3+ contributors • 1.1k+ PyPI downloads
             </span>
             <a href="https://github.com/PicadoLabs/terminal-agent" target="_blank" rel="noopener noreferrer" className="ml-auto text-[12px] font-semibold text-zinc-400 hover:text-emerald-600 flex items-center gap-1 transition-colors"><ExternalLink className="w-3.5 h-3.5" /> GitHub</a>
           </div>
@@ -319,7 +334,7 @@ export const DocsView = () => {
           <div className="border border-zinc-200 rounded-xl overflow-hidden mb-6">
             <InfoRow label="PyPI Package" value="terminal-agent-cli (v0.1.1)" link="https://pypi.org/project/terminal-agent-cli/" />
             <div className="border-t border-zinc-100"><InfoRow label="Tech Stack" value="Python (>=3.10), Typer, psutil, Docker" /></div>
-            <div className="border-t border-zinc-100"><InfoRow label="Community" value="4 contributors • 1,225+ PyPI downloads • 3 stars" /></div>
+            <div className="border-t border-zinc-100"><InfoRow label="Community" value="3+ contributors • 1.1k+ PyPI downloads • 3 stars" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Verification" value="Independent Verifier (dual-phase isolated test runner & AST contract assertions)" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Sandboxing" value="Dual-layer (psutil process-tree isolation with zombie cleanup + Docker containers)" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Security" value="Zero-Trust Secret Guard (.env/keys blocked, tokens redacted) + Command classifier" /></div>
@@ -328,7 +343,7 @@ export const DocsView = () => {
           {/* Execution Flow Diagram */}
           <div className="bg-zinc-50 rounded-2xl border border-zinc-200 p-6 shadow-sm mb-6">
             <div className="flex flex-col items-center gap-3">
-              <div className="flex items-center gap-4 w-full justify-center">
+              <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-4 w-full justify-center">
                 <div className="bg-white border border-zinc-200 px-4 py-3 rounded-xl shadow-sm text-center">
                   <Terminal className="w-5 h-5 text-zinc-700 mx-auto mb-1" />
                   <div className="text-[12px] font-bold text-zinc-900">Execute Code</div>
@@ -373,7 +388,7 @@ export const DocsView = () => {
             <h2 className="text-2xl font-bold text-zinc-900 tracking-tight">AgentBench</h2>
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-[11px] font-bold">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              4 contributors • 780+ PyPI downloads
+              4+ contributors • 830+ PyPI downloads
             </span>
             <a href="https://github.com/PicadoLabs/agent-bench" target="_blank" rel="noopener noreferrer" className="ml-auto text-[12px] font-semibold text-zinc-400 hover:text-emerald-600 flex items-center gap-1 transition-colors"><ExternalLink className="w-3.5 h-3.5" /> GitHub</a>
           </div>
@@ -383,7 +398,7 @@ export const DocsView = () => {
           <div className="border border-zinc-200 rounded-xl overflow-hidden mb-6">
             <InfoRow label="PyPI Package" value="agentbench-core (v1.0.0)" link="https://pypi.org/project/agentbench-core/" />
             <div className="border-t border-zinc-100"><InfoRow label="Tech Stack" value="Python (>=3.10), Node.js (>=18), FastAPI, React" /></div>
-            <div className="border-t border-zinc-100"><InfoRow label="Community" value="4 contributors • 780+ PyPI downloads • 6 stars" /></div>
+            <div className="border-t border-zinc-100"><InfoRow label="Community" value="4+ contributors • 830+ PyPI downloads • 6 stars" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Cost" value="$0.00 with free local Ollama models (Qwen2.5-Coder, DeepSeek)" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="Tasks" value="12 standardized polyglot challenges (Python pytest + Node.js node --test)" /></div>
             <div className="border-t border-zinc-100"><InfoRow label="PR Ingestion" value="CLI & Web tool to turn any public GitHub PR into a benchmark task" /></div>
