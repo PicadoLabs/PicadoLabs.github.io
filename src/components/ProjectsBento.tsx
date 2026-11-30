@@ -8,8 +8,9 @@ const projects = [
     stage: 'PLAN',
     name: 'build-with-ai',
     desc: 'Zero-API, local-first CLI that turns software ideas into phased architecture plans with persistent context memory (.buildwithai/) and 11 production templates.',
-    stack: 'npm • Node.js (>=18) • TypeScript',
-    stats: '30+ contributors • 1.5k+ downloads',
+    stack: ['npm', 'Node.js', 'TypeScript'],
+    contributors: '30+ contributors',
+    downloads: '1.5k+ downloads',
     repo: 'https://github.com/PicadoLabs/build-with-ai',
     packageUrl: 'https://www.npmjs.com/package/build-with-ai',
     packageLabel: 'npm: build-with-ai'
@@ -19,8 +20,9 @@ const projects = [
     stage: 'ROUTE',
     name: 'Model Router',
     desc: 'Sub-3ms Pareto AI Traffic Control Room with triple-mode heuristics + ONNX embeddings, Thompson Sampling RL auto-tuning, and PyPI distribution.',
-    stack: 'PyPI • Python (>=3.10) • FastAPI • React 18',
-    stats: '13+ contributors • 4k+ PyPI downloads',
+    stack: ['PyPI', 'Python', 'FastAPI', 'React'],
+    contributors: '13+ contributors',
+    downloads: '4k+ downloads',
     repo: 'https://github.com/PicadoLabs/ai-model-router',
     packageUrl: 'https://pypi.org/project/model-router-cli/',
     packageLabel: 'PyPI: model-router-cli'
@@ -30,8 +32,9 @@ const projects = [
     stage: 'EXECUTE',
     name: 'Terminal Agent',
     desc: 'Verify-first autonomous coding agent with independent test verifier, 12 core tools, dual sandboxing (psutil/Docker), and instant checkpoint rollback.',
-    stack: 'PyPI • Python (>=3.10) • Typer • Docker',
-    stats: '3+ contributors • 1.1k+ PyPI downloads',
+    stack: ['PyPI', 'Python', 'Typer', 'Docker'],
+    contributors: '3+ contributors',
+    downloads: '1.1k+ downloads',
     repo: 'https://github.com/PicadoLabs/terminal-agent',
     packageUrl: 'https://pypi.org/project/terminal-agent-cli/',
     packageLabel: 'PyPI: terminal-agent-cli'
@@ -41,8 +44,9 @@ const projects = [
     stage: 'EVALUATE',
     name: 'AgentBench',
     desc: 'Provider-agnostic benchmark platform with instant GitHub PR ingestion into reproducible tasks, local Ollama mode ($0 cost), and 5D composite scoring.',
-    stack: 'PyPI • Python (>=3.10) • Node.js • Pytest',
-    stats: '4+ contributors • 830+ PyPI downloads',
+    stack: ['PyPI', 'Python', 'Node.js', 'Pytest'],
+    contributors: '4+ contributors',
+    downloads: '830+ downloads',
     repo: 'https://github.com/PicadoLabs/agent-bench',
     packageUrl: 'https://pypi.org/project/agentbench-core/',
     packageLabel: 'PyPI: agentbench-core'
@@ -105,11 +109,14 @@ export const ProjectsBento = () => {
                 {proj.name}
               </h3>
 
-              {/* Stats pill */}
-              <div className="mb-4">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50/90 border border-emerald-200/70 text-emerald-800 text-[10px] font-mono font-bold">
+              {/* Stats pills */}
+              <div className="mb-4 flex flex-wrap items-center gap-1.5">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50/90 border border-emerald-200/70 text-emerald-800 text-[10px] font-mono font-bold whitespace-nowrap">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
-                  <span className="truncate">{proj.stats}</span>
+                  {proj.contributors}
+                </span>
+                <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-zinc-100 border border-zinc-200/70 text-zinc-700 text-[10px] font-mono font-bold whitespace-nowrap">
+                  {proj.downloads}
                 </span>
               </div>
               
@@ -120,8 +127,15 @@ export const ProjectsBento = () => {
               
               {/* Stack & Repo Footer */}
               <div className="pt-4 border-t border-zinc-100 mt-auto flex flex-col gap-3">
-                <div className="text-[11px] font-mono font-semibold text-zinc-500 truncate" title={proj.stack}>
-                  {proj.stack}
+                <div className="flex flex-wrap gap-1.5">
+                  {proj.stack.map((tech) => (
+                    <span
+                      key={tech}
+                      className="px-2 py-0.5 rounded bg-zinc-100/80 text-[10px] font-mono font-semibold text-zinc-600"
+                    >
+                      {tech}
+                    </span>
+                  ))}
                 </div>
                 
                 <div className="flex items-center justify-between text-xs font-semibold">
