@@ -189,13 +189,13 @@ export const Hero = () => {
         >
           <div className="flex items-center gap-2">
             <Download className="w-4 h-4 text-emerald-600" />
-            <span className="font-mono text-[13px] font-bold text-zinc-900">7.4k+</span>
+            <span className="font-mono text-[13px] font-bold text-zinc-900">6.9k+</span>
             <span className="text-[12px] font-medium text-zinc-500">Total Downloads</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-zinc-200" />
           <div className="flex items-center gap-2">
             <Users className="w-4 h-4 text-emerald-600" />
-            <span className="font-mono text-[13px] font-bold text-zinc-900">42+</span>
+            <span className="font-mono text-[13px] font-bold text-zinc-900">44+</span>
             <span className="text-[12px] font-medium text-zinc-500">Contributors</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-zinc-200" />

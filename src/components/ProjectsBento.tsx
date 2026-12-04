@@ -9,8 +9,8 @@ const projects = [
     name: 'build-with-ai',
     desc: 'Zero-API, local-first CLI that turns software ideas into phased architecture plans with persistent context memory (.buildwithai/) and 11 production templates.',
     stack: ['npm', 'Node.js', 'TypeScript'],
-    contributors: '30+ contributors',
-    downloads: '1.5k+ downloads',
+    contributors: '29+ contributors',
+    downloads: '1.4k+ downloads',
     repo: 'https://github.com/PicadoLabs/build-with-ai',
     packageUrl: 'https://www.npmjs.com/package/build-with-ai',
     packageLabel: 'npm: build-with-ai'
@@ -22,7 +22,7 @@ const projects = [
     desc: 'Sub-3ms Pareto AI Traffic Control Room with triple-mode heuristics + ONNX embeddings, Thompson Sampling RL auto-tuning, and PyPI distribution.',
     stack: ['PyPI', 'Python', 'FastAPI', 'React'],
     contributors: '13+ contributors',
-    downloads: '4k+ downloads',
+    downloads: '3.2k+ downloads',
     repo: 'https://github.com/PicadoLabs/ai-model-router',
     packageUrl: 'https://pypi.org/project/model-router-cli/',
     packageLabel: 'PyPI: model-router-cli'
@@ -33,8 +33,8 @@ const projects = [
     name: 'Terminal Agent',
     desc: 'Verify-first autonomous coding agent with independent test verifier, 12 core tools, dual sandboxing (psutil/Docker), and instant checkpoint rollback.',
     stack: ['PyPI', 'Python', 'Typer', 'Docker'],
-    contributors: '3+ contributors',
-    downloads: '1.1k+ downloads',
+    contributors: '4 contributors',
+    downloads: '1.2k+ downloads',
     repo: 'https://github.com/PicadoLabs/terminal-agent',
     packageUrl: 'https://pypi.org/project/terminal-agent-cli/',
     packageLabel: 'PyPI: terminal-agent-cli'
@@ -45,8 +45,8 @@ const projects = [
     name: 'AgentBench',
     desc: 'Provider-agnostic benchmark platform with instant GitHub PR ingestion into reproducible tasks, local Ollama mode ($0 cost), and 5D composite scoring.',
     stack: ['PyPI', 'Python', 'Node.js', 'Pytest'],
-    contributors: '4+ contributors',
-    downloads: '830+ downloads',
+    contributors: '5 contributors',
+    downloads: '890+ downloads',
     repo: 'https://github.com/PicadoLabs/agent-bench',
     packageUrl: 'https://pypi.org/project/agentbench-core/',
     packageLabel: 'PyPI: agentbench-core'
