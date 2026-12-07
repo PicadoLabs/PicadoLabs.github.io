@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { Snapshot } from './components/Snapshot';
@@ -9,8 +9,9 @@ import { ProofSection, Quickstart } from './components/ProofSection';
 import { Testimonials } from './components/Testimonials';
 import { FAQ } from './components/FAQ';
 import { CTA } from './components/CTA';
-import { DocsView } from './components/DocsView';
 import { Footer } from './components/Footer';
+
+const DocsView = lazy(() => import('./components/DocsView').then(m => ({ default: m.DocsView })));
 
 function App() {
   const [view, setView] = useState<'home' | 'docs'>('home');
@@ -54,7 +55,9 @@ function App() {
             <CTA />
           </>
         ) : (
-          <DocsView />
+          <Suspense fallback={<div className="min-h-screen flex items-center justify-center text-sm text-zinc-500 font-mono">Loading documentation...</div>}>
+            <DocsView />
+          </Suspense>
         )}
       </main>
 

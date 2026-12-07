@@ -1,0 +1,33 @@
+# PicadoLabs
+
+> Deterministic, verify-first open-source infrastructure for autonomous AI software agents.
+
+PicadoLabs divides the AI software engineering lifecycle into four specialized, verifiable open-source tools:
+
+## Core Projects
+
+1. **build-with-ai** (Plan)
+   - Package: `npm install -g build-with-ai` (v1.4.0)
+   - Repo: https://github.com/PicadoLabs/build-with-ai
+   - Purpose: Zero-API, local-first CLI that generates structured architecture plans with 11 production templates and persistent `.buildwithai/` context memory.
+
+2. **AI Model Router** (Route)
+   - Package: `pip install model-router-cli` (v1.2.0)
+   - Repo: https://github.com/PicadoLabs/ai-model-router
+   - Purpose: Sub-3ms Pareto LLM router and AI Traffic Control Room with regex heuristics, ONNX semantic embeddings, Thompson Sampling RL, and circuit-breaker fallbacks.
+
+3. **Terminal Agent** (Execute)
+   - Package: `pip install terminal-agent-cli` (v0.1.1)
+   - Repo: https://github.com/PicadoLabs/terminal-agent
+   - Purpose: Verify-first autonomous terminal coding agent with psutil/Docker sandboxing, 12-category self-healing repair, AST verification, and instant checkpoint rollback.
+
+4. **AgentBench** (Evaluate)
+   - Package: `pip install agentbench-core` (v1.0.0)
+   - Repo: https://github.com/PicadoLabs/agent-bench
+   - Purpose: Provider-agnostic, local-first benchmarking platform with instant GitHub PR ingestion, 12 polyglot tasks, $0 Ollama mode, and 5D composite scoring.
+
+## Links
+- Website: https://picadolabs.me
+- GitHub: https://github.com/PicadoLabs
+- Founder: Vardhman Gupta (https://github.com/Kaap10)
+- License: Apache 2.0

@@ -1,4 +1,5 @@
 import React from 'react';
+import { MagneticButton } from './ui/magnetic-button';
 
 export const CTA = () => {
   return (
@@ -50,12 +51,16 @@ export const CTA = () => {
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-          <a href="https://github.com/PicadoLabs" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto px-6 py-2.5 rounded-full bg-white hover:bg-zinc-50 text-zinc-900 text-[14px] font-bold transition-all shadow-lg shadow-black/10 flex items-center justify-center">
-            Explore GitHub
-          </a>
-          <a href="#docs" className="w-full sm:w-auto px-6 py-2.5 rounded-full bg-white/20 hover:bg-white/30 border border-white/10 text-white text-[14px] font-semibold transition-all backdrop-blur-md flex items-center justify-center">
-            Read Documentation
-          </a>
+          <MagneticButton className="w-full sm:w-auto">
+            <a href="https://github.com/PicadoLabs" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto px-6 py-2.5 rounded-full bg-white hover:bg-zinc-50 text-zinc-900 text-[14px] font-bold transition-all duration-150 shadow-lg shadow-black/10 flex items-center justify-center active:scale-98">
+              Explore GitHub
+            </a>
+          </MagneticButton>
+          <MagneticButton className="w-full sm:w-auto">
+            <a href="#docs" className="w-full sm:w-auto px-6 py-2.5 rounded-full bg-white/20 hover:bg-white/30 border border-white/10 text-white text-[14px] font-semibold transition-all duration-150 backdrop-blur-md flex items-center justify-center active:scale-98">
+              Read Documentation
+            </a>
+          </MagneticButton>
         </div>
       </div>
     </section>

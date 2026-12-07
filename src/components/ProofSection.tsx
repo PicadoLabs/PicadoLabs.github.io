@@ -21,7 +21,7 @@ export const ProofSection = () => {
               <div className="text-[12px] text-zinc-500 font-medium mt-0.5">Active Contributors</div>
             </div>
             <div>
-              <div className="text-2xl font-black text-emerald-600 font-mono tracking-tight">6.9k+</div>
+              <div className="text-2xl font-black text-emerald-600 font-mono tracking-tight">7.0k+</div>
               <div className="text-[12px] text-zinc-500 font-medium mt-0.5">Total Downloads</div>
             </div>
             <div className="pt-3 border-t border-zinc-200/60">

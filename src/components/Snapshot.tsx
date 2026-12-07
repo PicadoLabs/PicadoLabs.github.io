@@ -15,21 +15,21 @@ export const Snapshot = () => {
       link: 'https://github.com/PicadoLabs/ai-model-router',
       stage: 'Route',
       problem: 'Companies face ballooning API costs, rate limits, and latency spikes across models without explainable routing logic.',
-      edge: 'Sub-3ms Pareto AI Traffic Control Room UI with triple-mode analysis, Thompson Sampling RL, and PyPI distribution (13+ contributors • 3.2k+ PyPI downloads • model-router-cli v1.2.0).'
+      edge: 'Sub-3ms Pareto AI Traffic Control Room UI with triple-mode analysis, Thompson Sampling RL, and PyPI distribution (13+ contributors • 3.3k+ PyPI downloads • model-router-cli v1.2.0).'
     },
     {
       project: 'Terminal Agent',
       link: 'https://github.com/PicadoLabs/terminal-agent',
       stage: 'Execute',
       problem: 'Autonomous coding agents make sweeping unverified changes, hallucinate task success, and break repository builds.',
-      edge: 'Verify-first sandboxing (psutil/Docker), 12 core tools, 12-category self-healing recovery, and instant checkpoint rollback (4 contributors • 1.2k+ PyPI downloads • terminal-agent-cli v0.1.1).'
+      edge: 'Verify-first sandboxing (psutil/Docker), 12 core tools, 12-category self-healing recovery, and instant checkpoint rollback (4 contributors • 1.3k+ PyPI downloads • terminal-agent-cli v0.1.1).'
     },
     {
       project: 'AgentBench',
       link: 'https://github.com/PicadoLabs/agent-bench',
       stage: 'Evaluate',
       problem: 'Traditional LLM benchmarks test isolated toy functions, while evaluating multi-turn agents is complex and provider-locked.',
-      edge: 'Instant GitHub PR Ingestion into reproducible tasks, 12 polyglot benchmarks, local Ollama mode ($0 cost), and 5D composite scoring (5 contributors • 890+ PyPI downloads • agentbench-core v1.0.0).'
+      edge: 'Instant GitHub PR Ingestion into reproducible tasks, 12 polyglot benchmarks, local Ollama mode ($0 cost), and 5D composite scoring (5 contributors • 940+ PyPI downloads • agentbench-core v1.0.0).'
     }
   ];
 
